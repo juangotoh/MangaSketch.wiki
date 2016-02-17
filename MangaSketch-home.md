@@ -45,24 +45,35 @@ Windows Vista以降。.NETフレームワーク4.5.2以上の環境が必要で�
 
 ## ルビ
 ルビを付ける場合、つけたい部分をエディタ上で選択して「ルビ」ボタンをクリックします。
+
 ![rubi01.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/rubi01.jpg)
+
 すると編集中のテキストに青空文庫方式のルビが挿入されます。
+
 ![rubi02.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/rubi02.jpg)
+
 ルビはルビ範囲の中心付近にセンタリングして表示されます。均等割付などはできません。
+
 ![rubi03.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/rubi03.jpg)
 
 ##縦中横
 縦書きの場合、半角英数記号は日本語一文字の幅に圧縮して強制的に縦中横で表示します。
+
 ![text05.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/text05.jpg)
 
 ##漫画用外字の自動適用
 「コミックフォントで外字を使用」にチェックが付いている場合、特定のフォントで「!」「!!」「!!!」「!?」「??」「～」が漫画用外字に置き換えて表示されます。
+
 ![text06.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/text06.jpg)
 
 「外字の「!」を傾ける」にチェックが入っている場合、エクスクラメーションマークの3つまでの連続を、傾いたものに置き換えます。
+
 ![text07.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/text07.jpg)
+
 「外字の「!」を傾ける」にチェックが入っていない場合、エクスクラメーションマークの3つまでの連続を、成立したものに置き換えます。ただし、正立バージョンは外字に含まれないものがありますので、その場合通常の全角「！」や、半角「!」に置き換えます。
+
 ![text08.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/text08.jpg)
+
 少年ジャンプなど、エクスクラメーションマークが傾いた写植を伝統的に使っている雑誌が多いですが、かならずしも傾いてるわけではないので、このへんはお好みで使用してください。まあ、所詮ネームなので拘る必要もあまり感じられません。
 
 外字が適用されるフォントは、イワタアンチック体、もしくはリョービコミックフォントシリーズのみです。
@@ -91,7 +102,9 @@ Windows Vista以降。.NETフレームワーク4.5.2以上の環境が必要で�
 
 #JPEG画像書き出し
 ファイルメニューの「画像書き出し...」からJPEG形式での画像書き出しが行えます。全ページ一度に書き出しますので、保存場所をちゃんと選んでください。また、同じ名前のファイルがそこにあっても現在の仕様では確認無しで上書きするので気をつけてください。
+
 ![export01.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/export01.jpg)
+
 「☑テキスト書き出し」にチェックが入っていると、ネームの中のテキストをページ毎にまとめ、画像と同じファイル名で拡張子が.txtなテキストファイルとして同時に出力します。
 「☑コミック外字使用」にチェックが入っていると、テキスト出力時に、画面上と同じ外字を使用します。外字を使った部分はメモ帳などで開くと文字化けしますが、ネーム記述時と同じフォント設定でCLIP STUDIO PAINTなどにコピー＆ペーストすれば元に戻ります。チェックを外せば外字に置き換えない「!」「!!」「!!!」「!?」「??」「～」が出力されます。このチェックボックスは、編集メニューの「コミックフォントで外字を使用」にチェックが入っていない場合無効になります。
 「☑ルビを書き出す」にチェックが入っていると、テキスト書き出し時、ルビも書き出します。現在のところ、こうして出力したルビをCLIP STUDIO PAINTで自動的に使用するのは無理なので、通常はチェックを外してルビを出力しないほうがいいでしょう。出力する場合、青空文庫形式または、括弧書きでルビを表現したテキストが書き出されます。
