@@ -16,7 +16,9 @@ Windows Vista以降。.NETフレームワーク4.5.2以上の環境が必要で�
 ## 新規作成
 ファイルメニューの「新規...」で新規ネームを作成します。
 ページ数とページ進行方向、見開きのどちら側から始まるかを設定します。
+
 ![newDocument.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/newDocument.jpg)
+
 見開き単位で上から下に繋がったネーム用紙が作成されます。どのページにでも即座に書き込めます。
 
 ![newpages.jpg](https://github.com/juangotoh/MangaSketch/blob/master/MangaSketch/img/newpages.jpg)
